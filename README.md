@@ -1,4 +1,4 @@
-# exp_2_mode_characteristics_of_reflex_klystron_oscillator
+# exp_2_mode_characteristics_of_reflex_klystron_oscillator.
 
 # Experiment 2 — Mode Characteristics of Reflex Klystron
 ---
