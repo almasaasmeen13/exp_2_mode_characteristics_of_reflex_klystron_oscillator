@@ -68,12 +68,13 @@ As the bunches pass back through the resonator grids they interact with the gap 
 13. Change the repeller voltage and read the power and frequency for each repeller voltage.
 
 ## Observation
+<img width="1600" height="1344" alt="image" src="https://github.com/user-attachments/assets/1ebb3031-43bc-40ef-8ac3-a4cc80045b3f" />
 
-*(Include your own table relevant to the experiment.)*
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1170" height="1600" alt="image" src="https://github.com/user-attachments/assets/94fd1bd5-0467-4315-b5aa-3e2436e82c2b" />
+
 
 ## Precautions
 
@@ -89,5 +90,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
+The mode characteristics of the Reflex Klystron were studied successfully. The variation of output power with repeller voltage was observed, and the different modes of oscillation were identified. The experiment verified the principle of velocity modulation and electron bunching used for microwave generation.
 
-*(Write your own.)*
